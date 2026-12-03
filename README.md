@@ -43,7 +43,7 @@
 1. Склонируйте репозиторий и скопируйте папки как основу своего агента:
 
 ```bash
-git clone https://github.com/rinatazatch-ai/outreach-agent.git
+git clone https://github.com/rinatazatch-ai/mail-outreach-agent.git
 cp -r outreach-agent ~/agents/my-outreach
 ```
 
