@@ -1,6 +1,7 @@
 ---
 name: hh-signals
-description: Find demand signals on HeadHunter (hh.ru) for cold outreach — collects companies with fresh vacancies that indicate buying intent, crawls their public websites for published emails and phones, checks MX, and outputs a table «company · description · vacancy · search query · why it is a signal · email · phone · contact person · status». Use whenever the user asks to find leads, prospects or signals on HH, «find companies hiring …», «find demand signals», «build a prospect list from vacancies». Not for sending emails — this skill only finds and documents signals.
+description: >-
+  Find demand signals on HeadHunter (hh.ru) for cold outreach — collects companies with fresh vacancies that indicate buying intent, crawls their public websites for published emails and phones, checks MX, and outputs a table «company · description · vacancy · search query · why it is a signal · email · phone · contact person · status». Use whenever the user asks to find leads, prospects or signals on HH, «find companies hiring …», «find demand signals», «build a prospect list from vacancies». Not for sending emails — this skill only finds and documents signals.
 ---
 
 # HH Signals — demand signals from HeadHunter

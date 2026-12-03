@@ -1,6 +1,7 @@
 ---
 name: outreach-daily
-description: Prepare the next day's cold-email campaign — «charge the cannon» — for any outreach project: collect the base by the user's order, clean it (dedup → previous touches → stop-list → MX), write personalized letters, get explicit user approval, and create the campaign with an automatic 09:00 next-business-day start. Use whenever the user asks to «собери базу», «подготовь кампанию/рассылку на завтра», «собери N писем», «заряди пушку», «prepare tomorrow's campaign». Never sends anything itself and never answers clients — it only prepares; the scheduler/mailer fires at 09:00.
+description: >-
+  Prepare the next day's cold-email campaign — «charge the cannon» — for any outreach project: collect the base by the user's order, clean it (dedup → previous touches → stop-list → MX), write personalized letters, get explicit user approval, and create the campaign with an automatic 09:00 next-business-day start. Use whenever the user asks to «собери базу», «подготовь кампанию/рассылку на завтра», «собери N писем», «заряди пушку», «prepare tomorrow's campaign». Never sends anything itself and never answers clients — it only prepares; the scheduler/mailer fires at 09:00.
 ---
 
 # Outreach Daily — зарядка кампании на завтра
